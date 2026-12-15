@@ -1,0 +1,108 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffaf6;
+    color: #222;
+    padding-bottom: 75px;
+}
+
+header {
+    background: #ffd0b5;
+    text-align: center;
+    padding: 18px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 12px 3px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 8px #ddd;
+    z-index: 10;
+}
+
+button {
+    border: none;
+    background: #ffb18f;
+    padding: 10px 13px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.page {
+    padding: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+.banner {
+    background: #ffdbbd;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.food {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: white;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 17px;
+}
+
+.food h3 {
+    margin: 5px 0;
+}
+
+.food p {
+    font-weight: bold;
+}
+
+.emoji {
+    font-size: 35px;
+}
+
+.summary, .login-box {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.order {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+}

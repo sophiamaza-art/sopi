@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UniMeal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍽️ UniMeal</h1>
+    <p>Order • Eat • Enjoy</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">🏠 Home</button>
+    <button onclick="showPage('menu')">🍔 Menu</button>
+    <button onclick="showPage('cart')">🛒 Cart</button>
+    <button onclick="showPage('login')">👤 Login</button>
+</nav>
+
+<section id="home" class="page">
+    <input id="search" placeholder="Search food..." oninput="searchFood()">
+
+    <div class="banner">
+        <h2>Good Food, Good Mood!</h2>
+        <p>Enjoy your favorite meals!</p>
+    </div>
+
+    <h2>Popular Today</h2>
+    <div id="popular"></div>
+</section>
+
+<section id="menu" class="page" style="display:none">
+    <h2>Our Menu</h2>
+    <div id="foodList"></div>
+</section>
+
+<section id="cart" class="page" style="display:none">
+    <h2>My Cart 🛒</h2>
+    <div id="cartItems"></div>
+
+    <div class="summary">
+        <p>Subtotal: <b id="subtotal">₱0</b></p>
+        <p>Delivery Fee: <b>FREE</b></p>
+        <h2>Total: <span id="total">₱0</span></h2>
+        <button class="order" onclick="placeOrder()">Place Order</button>
+    </div>
+</section>
+
+<section id="login" class="page" style="display:none">
+    <div class="login-box">
+        <h2>Welcome to UniMeal!</h2>
+        <p>Login to your account</p>
+
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="login()">Login</button>
+        <p id="message"></p>
+        <p>Don't have an account? Sign up!</p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
